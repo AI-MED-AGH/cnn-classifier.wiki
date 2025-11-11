@@ -16,3 +16,5 @@ It provides reusable components for:
 The goal is to offer a clear and extendable training pipeline for CNN-based image classification tasks.
 
 ---
+
+> 🧬 *The CNN Classifier project demonstrates a full deep learning workflow — from preprocessing to model training and evaluation — built with PyTorch and timm for efficient multiclass image recognition.*
