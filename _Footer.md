@@ -1,1 +1,0 @@
-> 🧬 *The CNN Classifier project demonstrates a full deep learning workflow — from preprocessing to model training and evaluation — built with PyTorch and timm for efficient multiclass image recognition.*
