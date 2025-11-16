@@ -1,21 +1,21 @@
-# 🚀 Getting Started
+# Getting Started
 
 This guide will walk you through setting up and running the **CNN Classifier** a multiclass image classification project built with **PyTorch** and **timm**, based on a Convolutional Neural Network (CNN) backbone such as **EfficientNet**.
 
 ---
 
-## 🧩 Overview
+## Overview
 
 The CNN Classifier is designed for **multiclass image recognition tasks**, e.g., identifying multiple heart lung diseases from medical images.  
 It includes data preprocessing, model training, and evaluation steps all configurable via a simple JSON configuration file.
 
 ---
 
-## 🐍 1. First-Time Setup
+## 1. First-Time Setup
 
 Before running the project, make sure you have **Python 3.11** installed.
 
-### 🧠 Create a virtual environment
+### Create a virtual environment
 
 ```bash
 python3.11 -m venv venv
@@ -25,20 +25,20 @@ venv\Scripts\activate           # Windows
 
 ---
 
-## ⚙️ 2. Install Dependencies
+## 2. Install Dependencies
 
-### 🔥 Install PyTorch
+### Install PyTorch
 
 Follow the [official PyTorch Get Started Guide](https://pytorch.org/get-started/locally/) to install the correct version for your OS, Python, and GPU type.
 
-> 💡 **For AMD GPU users:**
+> **For AMD GPU users:**
 > Install PyTorch with ROCm **before** installing other packages:
 >
 > ```bash
 > pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/rocm6.3
 > ```
 
-### 📦 Install remaining dependencies
+### Install remaining dependencies
 
 Once PyTorch is installed, install all required Python packages:
 
@@ -48,7 +48,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🧰 3. Configuration File (`config.json`)
+## 3. Configuration File (`config.json`)
 
 The configuration file defines all dataset paths, model parameters, and training hyperparameters.
 It **must be created manually** in the main directory (the same folder as `config.py`).
@@ -101,7 +101,7 @@ It **must be created manually** in the main directory (the same folder as `confi
 
 ---
 
-## 🧼 4. Data Preprocessing
+## 4. Data Preprocessing
 
 Before training, all images must be preprocessed.
 This step:
@@ -116,7 +116,7 @@ This step:
 python preprocessing.py <data_dir>
 ```
 
-> 📝 **Note:**
+> **Note:**
 > The script **copies** files instead of moving them — your original dataset remains unchanged.
 
 ### Directory structure after preprocessing
@@ -132,7 +132,7 @@ Each subfolder will be automatically created in the path defined in your configu
 
 ---
 
-## 🏋️ 5. Training the Model
+## 5. Training the Model
 
 Once your data is prepared and configuration file is ready, you can begin training:
 
@@ -148,7 +148,7 @@ The training process will automatically:
 
 ---
 
-## 📊 6. Monitoring & Evaluation
+## 6. Monitoring & Evaluation
 
 During training, the console will display key metrics:
 
@@ -161,7 +161,7 @@ You can use these logs to monitor convergence and detect overfitting.
 
 ---
 
-## 🧠 7. Tips & Best Practices
+## 7. Tips & Best Practices
 
 * Use **GPU acceleration** (CUDA or ROCm) for faster training.
 
@@ -183,7 +183,7 @@ You can use these logs to monitor convergence and detect overfitting.
 
 ---
 
-## ✅ Quick Summary
+## Quick Summary
 
 | Step | Description                              |
 | ---- | ---------------------------------------- |
@@ -196,7 +196,7 @@ You can use these logs to monitor convergence and detect overfitting.
 
 ---
 
-## 🔗 Related Wiki Pages
+## Related Wiki Pages
 
 
 
